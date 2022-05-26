@@ -1,4 +1,5 @@
-**# Digital Measuring Tool**
+# **# Digital Measuring Tool**
+
 A lot of everyday tasks require you to make precise measurements. Also, the **[Digital Measuring Tool](https://www.mvikas.in/measuring-tool)** can change your approach to work and also the accuracy of your measurements. 
  
 It's true that technicians struggle to get exact and precise measurements while working on a project, whether it's an area, wall display, or other measurement tasks. If one is not thorough with the measurements, chances are there'll be a loss of quality or precision. 
